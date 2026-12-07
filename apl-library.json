@@ -1,0 +1,20 @@
+{
+  "name": "executor",
+  "package": "executor",
+  "version": "1.0.0",
+  "title": "مكتبة executor — مكتبة executor للغة APL للغة APL",
+  "description": "مكتبة executor للغة APL. كلمات عربية للغة APL تلف حزمة executor.",
+  "entry": "executor_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "executor"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "executor"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-executor"
+}
