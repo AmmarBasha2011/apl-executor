@@ -3,7 +3,7 @@
  "package": "executor",
  "version": "1.0.0",
  "title": "مكتبة executor للغة APL",
- "description": "مكتبة executor للغة APL. كلمات عربية للغة APL تلف حزمة executor.",
+ "description": "تشغيل العمليات الفرعية بسهولة بأسماء عربية: التحكم في العملية وانتظار انتهائها.",
  "entry": "executor_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
